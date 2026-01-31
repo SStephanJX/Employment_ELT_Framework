@@ -1,0 +1,260 @@
+# ============================================================
+# .gitignore for Employment ELT Framework
+# ============================================================
+
+# ============================================================
+# CRITICAL: Credentials and Secrets
+# ============================================================
+.env
+.env.*
+*.env
+secrets/
+credentials/
+*.key
+*.pem
+
+# ============================================================
+# Python
+# ============================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# ============================================================
+# Data Files (CRITICAL - Don't commit data!)
+# ============================================================
+# CSV files (extracted data)
+output/*.csv
+*.csv
+
+# Parquet files
+output/*.parquet
+*.parquet
+
+# Excel files (if used)
+*.xlsx
+*.xls
+
+# Archive directory contents (but keep the folder structure)
+output/archive/*.csv
+output/archive/*.parquet
+
+# Exception: Keep the archive directory itself
+!output/archive/.gitkeep
+
+# Any data directories
+data/
+raw_data/
+processed_data/
+staging/
+
+# ============================================================
+# Database files
+# ============================================================
+*.db
+*.sqlite
+*.sqlite3
+*.mdb
+*.accdb
+
+# ============================================================
+# Logs and temporary files
+# ============================================================
+logs/
+*.log
+*.log.*
+temp/
+tmp/
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# ============================================================
+# IDE and Editor files
+# ============================================================
+# VS Code
+.vscode/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ============================================================
+# Operating System files
+# ============================================================
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ============================================================
+# Project-specific
+# ============================================================
+# Output directory contents (but keep structure)
+output/*
+!output/.gitkeep
+!output/archive/
+output/archive/*
+!output/archive/.gitkeep
+
+# Configuration backups
+*.env.backup
+.env.old
+config.backup
+
+# Documentation builds
+docs/_build/
+site/
+
+# ============================================================
+# Snowflake specific
+# ============================================================
+# Snowflake connection files (if any)
+snowflake_config.json
+sf_connection.json
+
+# ============================================================
+# SQL Server specific
+# ============================================================
+# SQL Server data files (if local)
+*.mdf
+*.ldf
+
+# ============================================================
+# Archive and compressed files (generated)
+# ============================================================
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================================
+# Package manager files
+# ============================================================
+# pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# ============================================================
+# Misc
+# ============================================================
+# Backup files
+*.backup
+*.old
+*.orig
+
+# Debug files
+debug.py
+test_*.py
+scratch/
+playground/
+
+# Personal notes
+TODO.txt
+NOTES.txt
+notes/
+
+# ============================================================
+# KEEP THESE FILES (Exceptions to rules above)
+# ============================================================
+# Keep example/template files
+!.env.example
+!.env.template
+!config.example.json
+
+# Keep README files in otherwise ignored directories
+!**/README.md
+
+# Keep .gitkeep files to preserve empty directory structure
+!**/.gitkeep

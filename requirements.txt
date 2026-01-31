@@ -1,0 +1,18 @@
+# ============================================================
+# Python dependencies for the Employment ELT Framework
+# ============================================================
+
+# Core data handling
+pandas
+
+# SQL Server connectivity
+pyodbc
+
+# Environment variable support
+python-dotenv
+
+# Snowflake loading
+snowflake-connector-python
+
+# Parquet support (for efficient data staging)
+pyarrow
